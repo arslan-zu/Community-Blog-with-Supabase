@@ -1,0 +1,6 @@
+#EV
+.env
+.env.local
+
+#VS Code
+.vscode
