@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Blog</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Community Blog</h1>
+<div class="subtitle">Anyone can post. Posts are public and permanent.</div>
+
+<div id="setupWarning" class="setup-warning" style="display:none;">
+  <code>SUPABASE_URL</code> and <code>SUPABASE_ANON_KEY</code> near the top
+  of the script to your project's values.
+</div>
+
+<div class="post-form">
+  <label for="nameInput">Your name</label>
+  <input id="nameInput" type="text" maxlength="60" placeholder="e.g. Jordan">
+
+  <label for="titleInput">Post title</label>
+  <input id="titleInput" type="text" maxlength="120" placeholder="Give your post a title">
+
+  <label for="bodyInput">Post content</label>
+  <textarea id="bodyInput" maxlength="5000" placeholder="Write your post..."></textarea>
+  <div class="char-count" id="charCount">0 / 5000</div>
+
+  <button id="submitBtn" onclick="submitPost()">Publish post</button>
+  <div class="status-msg" id="statusMsg"></div>
+</div>
+
+<div id="postsContainer">
+  <div class="loading">Loading posts...</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
